@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 650" role="img" aria-labelledby="title desc">
+  <title id="title">Kifaru collection team at work</title>
+  <desc id="desc">An original illustration of a waste collection truck, a team member and recycling bins in a leafy city street.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b9e8ef"/><stop offset="1" stop-color="#f2f7df"/></linearGradient>
+    <linearGradient id="truck" x2="0" y2="1"><stop stop-color="#16844b"/><stop offset="1" stop-color="#075c39"/></linearGradient>
+    <linearGradient id="cab" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#d9e8df"/></linearGradient>
+    <linearGradient id="vest" x2="0" y2="1"><stop stop-color="#ffe458"/><stop offset="1" stop-color="#f5b925"/></linearGradient>
+    <linearGradient id="road" x2="0" y2="1"><stop stop-color="#c5d1c5"/><stop offset="1" stop-color="#84988c"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <rect width="1120" height="650" fill="url(#sky)"/>
+  <circle cx="910" cy="111" r="52" fill="#ffe17a" opacity=".8"/>
+  <path d="M0 254V153h97v101h23V103h91v151h28V137h89v117h40V78h95v176h32V125h94v129h35V93h104v161h41V145h84v109h47V117h95v137h41v-92h94v92z" fill="#bfd3c9"/>
+  <path d="M0 290c180-65 311-29 449 10s297 40 671-28v151H0z" fill="#8fbd78"/>
+  <path d="M0 394c238-73 494-81 1120-5v261H0z" fill="url(#road)"/>
+  <path d="M0 507c324-57 665-47 1120-8" fill="none" stroke="#d9e0ca" stroke-width="12" stroke-dasharray="42 34" opacity=".75"/>
+  <g fill="#237d49">
+    <circle cx="120" cy="260" r="53"/><circle cx="167" cy="250" r="41"/><circle cx="1000" cy="247" r="61"/><circle cx="1052" cy="260" r="42"/>
+  </g>
+  <g fill="#70b950">
+    <circle cx="113" cy="232" r="33"/><circle cx="157" cy="219" r="28"/><circle cx="992" cy="213" r="39"/><circle cx="1042" cy="231" r="28"/>
+  </g>
+  <path d="M78 287v116m943-116v116" stroke="#765c39" stroke-width="15"/>
+  <ellipse cx="585" cy="548" rx="395" ry="38" fill="#253c31" opacity=".25" filter="url(#shadow)"/>
+  <g>
+    <rect x="272" y="270" width="458" height="223" rx="20" fill="url(#truck)"/>
+    <path d="M294 286h414v188H294z" fill="#16894e"/>
+    <path d="M294 455h414v20H294z" fill="#f3cf36"/>
+    <path d="M730 327h135l99 92v78H720V347a20 20 0 0 1 10-20z" fill="url(#cab)"/>
+    <path d="M750 348h98l70 64H750z" fill="#70c4d5"/>
+    <path d="M750 348h98v64h-98z" fill="#83d2df"/>
+    <path d="M949 418h15v39h-15z" fill="#f4c735"/>
+    <rect x="274" y="260" width="455" height="22" rx="10" fill="#0c633c"/>
+    <circle cx="385" cy="493" r="56" fill="#25352d"/><circle cx="385" cy="493" r="29" fill="#dbe4dc"/><circle cx="385" cy="493" r="12" fill="#87968b"/>
+    <circle cx="843" cy="493" r="56" fill="#25352d"/><circle cx="843" cy="493" r="29" fill="#dbe4dc"/><circle cx="843" cy="493" r="12" fill="#87968b"/>
+    <g transform="translate(324 313)" fill="none" stroke="#e5f3e7" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M39 6 54 29H41l-8 13-13-8 8-14H15z"/>
+      <path d="m18 48 14 2 9-13 12 8-9 13H21z"/>
+      <path d="m52 51-7 12 14-1 8-13-9-5"/>
+    </g>
+    <text x="433" y="364" fill="#fff" font-family="Arial,sans-serif" font-size="36" font-weight="700">Kifaru</text>
+    <text x="436" y="393" fill="#e2f1e4" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1">WASTE MANAGEMENT</text>
+    <text x="433" y="432" fill="#d6edda" font-family="Arial,sans-serif" font-size="16">Collection in progress</text>
+  </g>
+  <g transform="translate(574 251)">
+    <ellipse cx="72" cy="288" rx="57" ry="12" fill="#27382f" opacity=".3"/>
+    <path d="M40 77c-20 18-21 62-19 99l-5 79 25 3 19-87 14 87h27l-5-101 10-63z" fill="#124b39"/>
+    <path d="m36 93 58 2 19 77-89 2z" fill="url(#vest)"/>
+    <path d="m28 165 82 0-5 12-81 0z" fill="#edf2dd"/>
+    <path d="M44 76c-8-19-3-39 16-43 20-5 36 7 37 26l-6 28-43-1z" fill="#123d32"/>
+    <ellipse cx="68" cy="76" rx="25" ry="31" fill="#9d6348"/>
+    <path d="M39 52c12-21 45-25 64-7l10 11-71 2z" fill="#0b6842"/>
+    <path d="M46 51c18-14 40-16 60-7l7 8z" fill="#f5c633"/>
+    <path d="M51 83c11 9 22 9 34 0" fill="none" stroke="#382d29" stroke-width="4" stroke-linecap="round"/>
+    <path d="M16 111-6 172l19 8 28-53m60-9 36 45-18 15-41-34" fill="#9d6348"/>
+    <path d="m4 169 20 10-6 14-22-9zM126 164l18 13-8 13-19-13z" fill="#f3c333"/>
+    <path d="m43 256-18 42m68-40 16 42" stroke="#183d30" stroke-width="19" stroke-linecap="round"/>
+    <path d="m14 298 30 1m48-1 33 0" stroke="#dce8df" stroke-width="13" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(923 423)">
+    <path d="M0 21h82l-7 116H8z" fill="#13844a"/>
+    <path d="M-5 9h92v17H-5z" rx="6" fill="#0d633c"/>
+    <path d="M20 2h45v8H20z" fill="#164b37"/>
+    <g fill="none" stroke="#e5f4e8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" transform="translate(24 54)">
+      <path d="m17 0 9 14h-8l-5 8-8-5 5-8H1z"/>
+      <path d="m1 28 9 1 6-8 8 5-6 9H3z"/>
+      <path d="m24 28-5 8 10-1 5-9-7-3"/>
+    </g>
+  </g>
+  <g transform="translate(1020 449)">
+    <path d="M0 18h64l-5 94H6z" fill="#f2c739"/>
+    <path d="M-4 8h72v14H-4z" fill="#d7a91f"/>
+    <path d="M18 1h32v7H18z" fill="#b68e1a"/>
+    <path d="M19 54c5-11 12-15 22-16-2 12-9 18-22 16zm6 20c5-10 12-14 22-14-2 12-9 17-22 14z" fill="#fff5c3"/>
+  </g>
+</svg>

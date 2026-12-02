@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="title">
+  <title id="title">Apartment and estate collection illustration</title>
+  <defs><linearGradient id="sky" y2="1"><stop stop-color="#c5eaf0"/><stop offset="1" stop-color="#f6f1d8"/></linearGradient><linearGradient id="glass" x2="1" y2="1"><stop stop-color="#d7f0ed"/><stop offset="1" stop-color="#6ba6a4"/></linearGradient></defs>
+  <rect width="720" height="360" fill="url(#sky)"/><circle cx="605" cy="66" r="32" fill="#ffd96b"/>
+  <path d="M0 268c178-50 399-25 720-65v157H0z" fill="#77b36c"/>
+  <path d="M113 82h203v202H113z" fill="#e8e4d3"/><path d="M328 122h176v162H328z" fill="#f2e9d4"/>
+  <path d="m96 83 117-43 119 43z" fill="#507f72"/><path d="M315 122 417 82l103 40z" fill="#416f67"/>
+  <g fill="url(#glass)" stroke="#fff" stroke-width="5"><path d="M135 105h38v38h-38z"/><path d="M195 105h38v38h-38z"/><path d="M255 105h38v38h-38z"/><path d="M135 162h38v38h-38z"/><path d="M195 162h38v38h-38z"/><path d="M255 162h38v38h-38z"/><path d="M350 148h42v40h-42z"/><path d="M418 148h42v40h-42z"/><path d="M350 208h42v40h-42z"/><path d="M418 208h42v40h-42z"/></g>
+  <path d="M222 221h44v63h-44zM397 237h38v47h-38z" fill="#855c42"/>
+  <g fill="#24824b"><circle cx="53" cy="231" r="37"/><circle cx="80" cy="241" r="29"/><circle cx="579" cy="220" r="47"/><circle cx="624" cy="232" r="37"/></g>
+  <path d="M54 259v51m568-48v48" stroke="#765939" stroke-width="11"/>
+  <g transform="translate(521 260)"><path d="M0 10h52l-5 72H6z" fill="#16844a"/><path d="M-3 3h59v11H-3z" fill="#0c633c"/></g><g transform="translate(582 272)"><path d="M0 8h43l-4 57H5z" fill="#f0c538"/><path d="M-3 2h49v9H-3z" fill="#d2a81f"/></g>
+  <path d="M0 305c239-23 492-17 720 5v50H0z" fill="#bacab7"/>
+</svg>

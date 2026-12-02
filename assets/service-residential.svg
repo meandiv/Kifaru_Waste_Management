@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="title">
+  <title id="title">Residential collection illustration</title>
+  <defs><linearGradient id="sky" y2="1"><stop stop-color="#bce8ee"/><stop offset="1" stop-color="#eff6db"/></linearGradient><linearGradient id="wall" y2="1"><stop stop-color="#fffdf4"/><stop offset="1" stop-color="#e8dcc5"/></linearGradient></defs>
+  <rect width="720" height="360" fill="url(#sky)"/><circle cx="590" cy="63" r="35" fill="#ffda67"/>
+  <path d="M0 261c151-52 355-22 720-70v169H0z" fill="#80b867"/>
+  <path d="M0 306c207-31 462-25 720-2v56H0z" fill="#c6d1bc"/>
+  <g fill="#23824a"><circle cx="78" cy="189" r="47"/><circle cx="120" cy="180" r="34"/><path d="M75 218v70h12v-70"/></g>
+  <path d="m161 155 139-93 142 93v131H161z" fill="url(#wall)" stroke="#d1c3a9" stroke-width="5"/>
+  <path d="m145 159 154-105 159 105-13 16-146-94-141 94z" fill="#9b5b3e"/>
+  <path d="M277 187h50v101h-50z" fill="#835b3e"/><circle cx="315" cy="239" r="3" fill="#f5d166"/>
+  <g fill="#7fc8d1" stroke="#fff" stroke-width="7"><path d="M185 181h49v42h-49z"/><path d="M357 181h49v42h-49z"/></g>
+  <g transform="translate(505 218)"><path d="M0 15h65l-6 93H6z" fill="#167d48"/><path d="M-4 5h73v15H-4z" fill="#0b603a"/><path d="M16 0h32v6H16z" fill="#164b37"/><path d="m22 49 9 14h-7l-6 8-7-4 5-8H9z" fill="none" stroke="#e6f4e8" stroke-width="4"/></g>
+  <g transform="translate(583 231)"><path d="M0 13h55l-5 78H6z" fill="#efc436"/><path d="M-3 5h61v12H-3z" fill="#d3a820"/></g>
+</svg>

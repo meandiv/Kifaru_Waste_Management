@@ -1,0 +1,18 @@
+<?php
+require __DIR__.'/../config/config.php'; require __DIR__.'/../config/db.php'; require_role(['super_admin','operations','finance']);
+$nonce=csp_nonce();$role=current_user()['role'];$date=trim((string)($_GET['date']??''));$status=(string)($_GET['status']??'');$unassignedOnly=($_GET['unassigned']??'')==='1';$where=[];$params=[];
+if($date&&preg_match('/^\d{4}-\d{2}-\d{2}$/',$date)){$where[]='DATE(j.scheduled_at)=?';$params[]=$date;}
+$statuses=['Scheduled','Assigned','En route','Arrived','Collected','Completed','Unable to collect','Cancelled'];if($status&&in_array($status,$statuses,true)){$where[]='j.status=?';$params[]=$status;}
+if($unassignedOnly){$where[]='NOT EXISTS (SELECT 1 FROM job_assignments ja_filter WHERE ja_filter.job_id=j.id AND ja_filter.ended_at IS NULL)';}
+$sql='SELECT j.id,j.job_number,j.status,j.scheduled_at,r.request_number,a.name account_name,p.name property_name,sa.name area_name,t.name team_name,v.registration
+ FROM collection_jobs j JOIN collection_requests r ON r.id=j.request_id JOIN accounts a ON a.id=r.account_id JOIN properties p ON p.id=r.property_id
+ LEFT JOIN service_areas sa ON sa.county_id=p.county_id
+ LEFT JOIN job_assignments ja ON ja.job_id=j.id AND ja.ended_at IS NULL
+ LEFT JOIN collection_teams t ON t.id=ja.team_id LEFT JOIN vehicles v ON v.id=ja.vehicle_id'.
+ ($where?' WHERE '.implode(' AND ',$where):'').' ORDER BY j.scheduled_at DESC,j.id DESC LIMIT 500';
+$stmt=db()->prepare($sql);$stmt->execute($params);$rows=$stmt->fetchAll();
+?>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Schedule & jobs | <?=e(APP_NAME)?></title><link rel="stylesheet" href="<?=e(BASE_URL)?>/assets/site.css"></head><body><?php require dirname(__DIR__).'/includes/portal-shell.php'; ?><main class="app-main"><header class="app-topbar"><div><h1>Schedule & jobs</h1><p>Filter assignments and open a job to assign or reassign a team and vehicle.</p></div></header>
+<form class="app-card form-grid" method="get"><label class="field"><span>Scheduled date</span><input type="date" name="date" value="<?=e($date)?>"></label><label class="field"><span>Status</span><select name="status"><option value="">All statuses</option><?php foreach($statuses as$s):?><option value="<?=e($s)?>" <?=$status===$s?'selected':''?>><?=e($s)?></option><?php endforeach?></select></label><label class="inline-check"><input type="checkbox" name="unassigned" value="1" <?=$unassignedOnly?'checked':''?>><span>Unassigned only</span></label><div class="hero-actions"><button class="button" type="submit">Filter jobs</button><a class="button secondary" href="<?=e(BASE_URL)?>/admin/schedule.php">Clear</a></div></form>
+<section class="app-card"><div class="table-wrap"><table class="data-table"><thead><tr><th>Job</th><th>Request / account</th><th>Property</th><th>Scheduled</th><th>Team / vehicle</th><th>Status</th><th></th></tr></thead><tbody><?php if(!$rows):?><tr><td colspan="7"><div class="empty-state">No jobs match these filters.</div></td></tr><?php endif;foreach($rows as$r):?><tr><td><?=e($r['job_number'])?></td><td><?=e($r['request_number'])?><br><?=e($r['account_name'])?></td><td><?=e($r['property_name'])?><?= $r['area_name']?'<br><small>'.e($r['area_name']).'</small>':'' ?></td><td><?=e(format_date($r['scheduled_at'],'j M Y H:i'))?></td><td><?=e($r['team_name']?:'Unassigned')?> · <?=e($r['registration']?:'No vehicle')?></td><td><span class="status-pill"><?=e($r['status'])?></span></td><td><a class="button secondary" href="<?=e(BASE_URL)?>/admin/job.php?id=<?=(int)$r['id']?>">Manage</a></td></tr><?php endforeach?></tbody></table></div></section>
+</main></div></body></html>

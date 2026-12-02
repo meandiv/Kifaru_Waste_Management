@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="title">
+  <title id="title">Recycling bins and green leaves illustration</title>
+  <defs><linearGradient id="sky" y2="1"><stop stop-color="#d7f0e2"/><stop offset="1" stop-color="#f5f2d9"/></linearGradient></defs>
+  <rect width="720" height="360" fill="url(#sky)"/><circle cx="601" cy="58" r="33" fill="#ffdc70"/>
+  <path d="M0 268c177-53 399-22 720-64v156H0z" fill="#83bb70"/>
+  <path d="M0 315c243-25 459-16 720 5v40H0z" fill="#c4d1ba"/>
+  <g fill="#2c9850"><path d="M114 159c-47-51-93-37-91-8 3 33 43 46 91 8zm-8 32c-25-57-73-55-80-27-7 32 27 53 80 27zm516-45c39-52 83-42 85-14 2 31-34 47-85 14zm-2 36c29-53 73-47 77-19 4 31-31 48-77 19z"/></g>
+  <path d="M113 187v91m508-99v93" stroke="#745c39" stroke-width="11"/>
+  <g transform="translate(199 111)"><path d="M0 34h115l-11 163H12z" fill="#15814a"/><path d="M-9 18h133v24H-9z" fill="#0c633a"/><path d="M25 5h63v13H25z" fill="#16543b"/><g fill="none" stroke="#e7f5e9" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" transform="translate(31 82)"><path d="m26 0 14 22H28l-8 13-12-8 8-13H2z"/><path d="m5 45 14 2 9-12 12 8-9 13H9z"/><path d="m46 44-7 13 15-1 8-15-11-6"/></g></g>
+  <g transform="translate(354 131)"><path d="M0 29h105l-10 151H11z" fill="#347bc1"/><path d="M-8 15h121v21H-8z" fill="#225f9c"/><path d="M25 3h55v12H25z" fill="#22558a"/><g fill="none" stroke="#edf7ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" transform="translate(27 78)"><path d="m26 0 14 22H28l-8 13-12-8 8-13H2z"/><path d="m5 45 14 2 9-12 12 8-9 13H9z"/></g></g>
+  <g transform="translate(492 155)"><path d="M0 25h99l-9 131H10z" fill="#edbc27"/><path d="M-8 11h115v20H-8z" fill="#c99816"/><path d="M26 0h48v11H26z" fill="#ad8419"/><path d="M29 70c9-22 24-27 45-25-6 23-20 31-45 25zm-2 29c9-21 24-27 45-24-5 23-20 30-45 24z" fill="#fff5c6"/></g>
+</svg>
